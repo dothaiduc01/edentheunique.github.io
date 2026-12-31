@@ -23,6 +23,28 @@
     }),{rootMargin:'0px 0px 10% 0px',threshold:0});
     reveals.forEach(e=>observer.observe(e));
   } else reveals.forEach(e=>e.classList.add('visible'));
+  // Animate small, meaningful groups once, a little before they enter view.
+  // No content is hidden before this observer fires, so deep links and keyboard focus remain usable.
+  if ('IntersectionObserver' in window && !reduce) {
+    document.documentElement.classList.add('motion-enhanced');
+    const targets = document.querySelectorAll(
+      '.signal-grid > div, .company-head, .company-intro, .scope-label, .scope-item, .projects-title, .case, .company > .metrics'
+    );
+    const motionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        el.classList.add('motion-seen');
+        motionObserver.unobserve(el);
+      });
+    }, {rootMargin: '0px 0px 5% 0px', threshold: 0});
+    targets.forEach(el => {
+      const siblings = [...el.parentElement.children].filter(child => child.matches('.scope-item, .case, .signal-grid > div'));
+      const index = Math.max(0, siblings.indexOf(el));
+      el.style.setProperty('--motion-delay', Math.min(index * 70, 140) + 'ms');
+      motionObserver.observe(el);
+    });
+  }
   const sections=[...document.querySelectorAll('.company')];
   const links=[...document.querySelectorAll('.journey-nav a')];
   let scheduled=false;
