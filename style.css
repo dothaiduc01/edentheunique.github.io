@@ -14,3 +14,60 @@ dialog{border:0;padding:0;background:var(--dark);color:white;max-width:min(92vw,
 @media(max-width:760px){.shell{width:calc(100% - 32px)}.nav-inner{height:60px;gap:14px}.nav-inner .nav-cta{display:none}.menu-toggle{display:block;margin-left:auto;font-size:13px;font-weight:800}.nav-inner nav{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);padding:8px 16px 16px;border-bottom:1px solid var(--edge)}.nav-inner nav.open{display:flex}.nav-inner nav a{padding:12px 10px;border-bottom:1px solid var(--edge)}.hero{display:flex;flex-direction:column;align-items:stretch;gap:31px;padding-block:38px 30px}.hero h1{font-size:clamp(100px,25vw,160px);margin-top:24px}.hero-lead{font-size:31px;margin-top:23px}.hero-desc{font-size:15px}.hero-visual{height:370px;gap:8px}.hero-actions{gap:17px}.hero-image span{font-size:9px;left:9px;bottom:10px}.signal-grid{grid-template-columns:repeat(2,1fr);gap:20px 12px;padding-block:22px}.signal-grid>div{padding-left:12px}.signal-grid strong{font-size:38px}.section{padding-block:54px}.section-heading{margin-bottom:25px}.about-grid,.sample-layout{grid-template-columns:1fr;gap:30px}.education{margin-top:4px}.skill-grid{grid-template-columns:1fr 1fr;gap:0 16px}.skill{grid-template-columns:20px 1fr;gap:6px 8px;padding:17px 0}.skill h3{font-size:18px}.skill p{font-size:12px}.skill-mark{font-size:17px}.journey-layout{display:block}.journey-nav{top:60px;background:var(--paper);z-index:20;overflow-x:auto;padding:7px 0 10px;margin:0 0 15px;scrollbar-width:thin}.journey-nav nav{flex-direction:row;align-items:stretch;gap:6px;border:0;width:max-content}.journey-nav a{border:1px solid var(--edge);border-radius:9px;padding:8px 12px;min-width:100px}.journey-nav a span{font-size:13px;white-space:nowrap}.journey-nav a small{font-size:10px}.journey-nav a.active{border-color:var(--orange)}.company{scroll-margin-top:145px;padding-top:22px;padding-bottom:30px}.company-head{flex-direction:column;gap:13px}.role{width:100%;max-width:none;padding:10px 13px;display:flex;align-items:center;gap:12px;min-width:0}.role strong{margin:0;font-size:16px}.company-intro{font-size:15px}.scope-item{grid-template-columns:1fr;padding:13px;gap:6px}.case-grid{grid-template-columns:1fr}.case:only-child{max-width:none}.case-text h4{font-size:25px}.cover-wrap{height:230px}.case{scroll-margin-top:145px}.footer-content{align-items:flex-start}.footer-content>div:last-child{flex-direction:column;gap:6px}.footer-content p{font-size:11px}}
 @media(max-width:365px){.hero-visual{height:300px}.hero-actions{align-items:flex-start;flex-direction:column;gap:12px}.scope-item p{font-size:12px}.skill-grid{grid-template-columns:1fr}.case-cover{object-position:center}.signal-grid strong{font-size:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal,.js .hero-copy,.js .hero-image{opacity:1;transform:none;animation:none;transition:none}*{transition:none!important}}
+
+/* Portfolio motion — progressive enhancement, no external dependencies. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .hero-copy { animation: none; }
+  .js .hero-copy .hero-kicker { animation: eden-rise .65s .04s both; }
+  .js .hero-name { animation: eden-name .95s .12s backwards; }
+  .js .name-full { animation: eden-rise .72s .23s both; }
+  .js .hero-lead { animation: eden-rise .78s .31s both; }
+  .js .hero-desc { animation: eden-rise .78s .39s both; }
+  .js .hero-actions { animation: eden-rise .78s .47s both; }
+  .js .hero-image { animation: eden-image 1.05s backwards; }
+  .js .hero-main { animation-delay: .13s; }
+  .js .hero-upper { animation-delay: .26s; }
+  .js .hero-lower { animation-delay: .39s; }
+  .js .hero-image span { animation: eden-rise .6s .72s both; }
+  .js .reveal { transform: translateY(22px); transition: opacity .65s ease, transform .78s cubic-bezier(.22,1,.36,1); }
+  .js .reveal.visible, .js .reveal:focus-within { opacity: 1; transform: none; }
+  /* Reveal smaller parts of the journey as they enter the viewport. */
+  .js.motion-enhanced .company.reveal { opacity: 1; transform: none; transition: none; }
+  .js.motion-enhanced .motion-seen { animation: eden-rise .72s cubic-bezier(.22,1,.36,1) backwards; animation-delay: var(--motion-delay,0ms); }
+  .js.motion-enhanced .motion-seen:focus-within { animation: none; opacity: 1; transform: none; }
+  .js.motion-enhanced .signal-grid .motion-seen { animation-name: eden-signal; }
+  .skill-grid .skill:nth-child(3n+2) { transition-delay: 70ms; }
+  .skill-grid .skill:nth-child(3n) { transition-delay: 140ms; }
+  .case details[open] .case-details { animation: eden-detail .45s cubic-bezier(.22,1,.36,1) both; }
+  .case details[open] .case-details > h5:first-child,
+  .case details[open] .case-details > ul:first-of-type { animation: eden-rise .52s .06s both; }
+  .photo img { transition: transform .55s cubic-bezier(.22,1,.36,1); }
+  .open-case { transition: color .25s ease; }
+  .sample-links a > span, .primary > span, .nav-cta > span, .text-link > span { display:inline-block; transition: transform .3s cubic-bezier(.22,1,.36,1); }
+  .sample-links a:hover > span, .nav-cta:hover > span { transform: translate(3px,-3px); }
+  .primary:hover > span { transform: translate(3px,3px); }
+  .text-link:hover > span { transform: translateY(3px); }
+  dialog[open] { animation: eden-dialog .35s cubic-bezier(.22,1,.36,1) both; }
+  dialog[open]::backdrop { animation: eden-backdrop .25s ease both; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .case { transition: box-shadow .35s ease, border-color .35s ease; }
+  .case:hover { box-shadow: 0 16px 38px #17272118; border-color: #aab8a3; }
+  .case:hover .open-case { color: var(--orange); }
+  .case-cover { transition: transform .75s cubic-bezier(.22,1,.36,1); }
+  .case:hover .case-cover { transform:scale(1.055); }
+  .photo:hover img { transform:scale(1.055); }
+  .scope-item { transition: background .3s, box-shadow .3s; }
+  .scope-item:hover { background:#e2e7d7; box-shadow:0 5px 16px #1727210b; }
+}
+@keyframes eden-rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+@keyframes eden-name { from { opacity:0; transform:translateY(24px); clip-path:inset(0 -10% 100% -10%); } to { opacity:1; transform:translateY(0); clip-path:inset(-25% -10% -25% -10%); } }
+@keyframes eden-image { from { opacity:0; transform:translateY(22px); clip-path:inset(12% 0 0 0 round 16px); } to { opacity:1; transform:translateY(0); clip-path:inset(0 round 16px); } }
+@keyframes eden-signal { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@keyframes eden-detail { from { opacity:.45; transform:translateY(-5px); } to { opacity:1; transform:translateY(0); } }
+@keyframes eden-dialog { from { opacity:0; transform:translateY(12px) scale(.985); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes eden-backdrop { from { opacity:0; } to { opacity:1; } }
+@media(prefers-reduced-motion:reduce) {
+  .js.motion-enhanced .motion-seen { animation:none; }
+  .hero-image:hover img, .case:hover .case-cover { transform:none; }
+}
