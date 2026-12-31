@@ -1,0 +1,472 @@
+{
+  "companies": [
+    {
+      "id": "sea",
+      "name": "SEA Holdings",
+      "date": "2020–2021",
+      "type": "Employment",
+      "role": "Marketing Executive",
+      "context": "Formerly Sunshine Holding Limited",
+      "intro": "Worked across brand, product and digital communications, supporting business development and launch activities.",
+      "scope": [
+        [
+          "Digital & content",
+          "Managed the fanpage and website; developed product and launch content; tracked campaign performance and optimized content."
+        ],
+        [
+          "Research & business support",
+          "Conducted market research, supported sales activities and contributed to product communication."
+        ],
+        [
+          "Events & partnerships",
+          "Organized seminars, webinars and workshops; coordinated partnerships and brand awareness activities."
+        ]
+      ],
+      "projects": [
+        {
+          "id": "v-cell",
+          "name": "V-Cell brand identity",
+          "kind": "Brand communications",
+          "summary": "Co-developed the content of brand guidelines for the refurbished mobile phone production branch.",
+          "images": [
+            {
+              "file": "v-cell",
+              "alt": "V-Cell brand logo"
+            }
+          ],
+          "contribution": [
+            "Developed brand positioning, mission, vision, values and audience definition with colleagues.",
+            "Contributed to logo usage, typography, colour palette and visual style guidelines.",
+            "Set tone-of-voice and content principles for social, website and product communications."
+          ],
+          "result": "Brand guidelines content completed collaboratively; no numerical results reported."
+        },
+        {
+          "id": "techfest",
+          "name": "Techfest 2020",
+          "kind": "Event & stakeholder communications",
+          "summary": "Supported SEA Holdings’ startup ecosystem activities, including Techfest 2020 and external media partnerships.",
+          "images": [
+            {
+              "file": "techfest",
+              "alt": "Techfest 2020 national startup competition recognition"
+            },
+            {
+              "file": "techfest-panel",
+              "alt": "Techfest 2020 final competition presentation"
+            }
+          ],
+          "contribution": [
+            "Participated as an organizer/sponsor and served as a member of the judging panel at the national startup talent competition grand finale.",
+            "Worked with the CMO to connect with the Ministry of Education and Training for the National Startup Day for Students 2020 talkshow.",
+            "Connected with World Company Day to publish an interview with the CEO."
+          ],
+          "result": "Selected milestone: participation in Techfest 2020’s grand finale and startup ecosystem engagement."
+        }
+      ]
+    },
+    {
+      "id": "sconnect",
+      "name": "Sconnect",
+      "date": "2022–2023",
+      "type": "Employment",
+      "role": "PR / Content Executive",
+      "context": "WOA Universal",
+      "intro": "Developed brand content and licensing communications, connecting Wolfoo with audiences, media and partners.",
+      "scope": [
+        [
+          "Editorial & brand strategy",
+          "Developed content strategy, editorial calendars and PR activities aligned with brand positioning."
+        ],
+        [
+          "Partnerships & media",
+          "Established brand guidelines and partnership messaging; coordinated media and press for events and launches."
+        ],
+        [
+          "Sales & performance",
+          "Prepared pitch materials and brand storytelling; tracked content, traffic and reach to improve performance."
+        ]
+      ],
+      "projects": [
+        {
+          "id": "wolfoo",
+          "name": "Collect Loving Points with Wolfoo",
+          "kind": "Brand activation · 2023",
+          "summary": "Developed and executed the Wolfoo Activation 2023 campaign across digital platforms and an offline family event.",
+          "images": [
+            {
+              "file": "wolfoo-event",
+              "alt": "Wolfoo family activation at AEON Mall Long Biên"
+            },
+            {
+              "file": "wolfoo-campaign",
+              "alt": "Collect Loving Points with Wolfoo campaign visual"
+            }
+          ],
+          "contribution": [
+            "Developed campaign content and messaging for online communications.",
+            "Supported execution of the offline activation at AEON Mall Long Biên.",
+            "Coordinated communications around the activation."
+          ],
+          "metrics": [
+            {
+              "value": "4.5M",
+              "label": "Online Reach across platforms"
+            },
+            {
+              "value": "800",
+              "label": "Families attending the offline event"
+            }
+          ],
+          "note": "Campaign-level results from the original portfolio."
+        },
+        {
+          "id": "licensing",
+          "name": "Wolfoo licensing partnerships",
+          "kind": "Product & partner communications",
+          "summary": "Planned and collaborated with partners to launch licensed Wolfoo products.",
+          "images": [
+            {
+              "file": "wolfoo-books",
+              "alt": "Wolfoo licensed books from 1980 Books"
+            },
+            {
+              "file": "wolfoo-canifa",
+              "alt": "Wolfoo and Canifa licensed apparel"
+            },
+            {
+              "file": "wolfoo-boardgame",
+              "alt": "Wolfoo collaboration with BoardGameVN"
+            },
+            {
+              "file": "wolfoo-bibica",
+              "alt": "Wolfoo collaboration with Bibica"
+            }
+          ],
+          "contribution": [
+            "Worked with 1980 Books, Canifa, BoardGameVN and Bibica on licensed product launches.",
+            "Developed partnership messaging and product storytelling aligned with the Wolfoo brand."
+          ],
+          "result": "Licensed product collaborations with four named partners; no numeric campaign results reported."
+        }
+      ]
+    },
+    {
+      "id": "vccorp",
+      "name": "VCCorp",
+      "date": "2023–2024",
+      "type": "Employment",
+      "role": "PR / Content Specialist",
+      "context": "Bizfly Martech",
+      "intro": "Led content and communications for BizShop, working closely with product, design and team members.",
+      "scope": [
+        [
+          "Content leadership",
+          "Served as PR/Content Leader for BizShop; developed communication and content plans."
+        ],
+        [
+          "Team coordination",
+          "Assigned tasks and aligned deliverables with team members."
+        ],
+        [
+          "Product communications",
+          "Collaborated with product and design teams on the product landing page and inbound communication."
+        ]
+      ],
+      "projects": [
+        {
+          "id": "bizshop",
+          "name": "BizShop inbound communications",
+          "kind": "Product marketing · Lead generation",
+          "summary": "Led PR and content planning for BizShop and organized an inbound online event.",
+          "images": [
+            {
+              "file": "bizshop",
+              "alt": "BizShop product visual"
+            }
+          ],
+          "contribution": [
+            "Planned product communications and coordinated the landing page development stages.",
+            "Organized an online inbound event and supported lead-generation communication."
+          ],
+          "metrics": [
+            {
+              "value": "~300",
+              "label": "Organic online event participants"
+            },
+            {
+              "value": "~25%",
+              "label": "Lead rate"
+            }
+          ],
+          "note": "Approximate campaign figures as recorded in the original portfolio."
+        }
+      ]
+    },
+    {
+      "id": "taj",
+      "name": "TAJ Vietnam",
+      "date": "2026",
+      "type": "Freelance client",
+      "role": "PR Specialist",
+      "context": "Art & cultural communications",
+      "intro": "Worked on two distinct art projects, translating creative concepts into audience-facing narratives and communications across the event lifecycle.",
+      "scope": [
+        [
+          "Planning & direction",
+          "Contributed to project scoping, objectives and communications planning before, during and after the events."
+        ],
+        [
+          "Narrative & content",
+          "Developed exhibition copy, scripts, stage materials, visitor communications and promotional or documentary narratives."
+        ],
+        [
+          "Creative collaboration",
+          "Aligned messaging and information across artists, creative studios, production teams and project partners."
+        ]
+      ],
+      "metrics": [
+        {
+          "value": "~3M",
+          "label": "Online Reach across platforms"
+        }
+      ],
+      "metricNote": "Combined reported online reach across both TAJ projects; not attributed to either exhibition or performance individually.",
+      "projects": [
+        {
+          "id": "sun",
+          "name": "We Are Made of SUN",
+          "kind": "Art exhibition",
+          "summary": "Developed audience-facing exhibition content and communicated the creative experience to visitors.",
+          "images": [
+            {
+              "file": "sun-exhibition",
+              "alt": "We Are Made of SUN artwork and exhibition space"
+            },
+            {
+              "file": "sun-gallery",
+              "alt": "Visitors experiencing the illuminated gallery"
+            }
+          ],
+          "contribution": [
+            "Contributed to exhibition objectives and communication planning.",
+            "Developed exhibition copy, visitor communications and audience-facing content.",
+            "Coordinated messaging with artists, creative studios and other project stakeholders across the exhibition lifecycle."
+          ],
+          "metrics": [
+            {
+              "value": "3,400+",
+              "label": "Exhibition visitors"
+            }
+          ],
+          "note": "Reported exhibition attendance."
+        },
+        {
+          "id": "flow",
+          "name": "The Flow of Evolution",
+          "kind": "Immersive art performance",
+          "summary": "Supported the creative narrative, performance communications and campaign content for an immersive art show.",
+          "images": [
+            {
+              "file": "flow-stage",
+              "alt": "Blue-lit immersive stage performance"
+            },
+            {
+              "file": "flow-event",
+              "alt": "The Flow of Evolution stage and event team"
+            }
+          ],
+          "contribution": [
+            "Contributed to performance planning and scope.",
+            "Wrote narrative structures and scripts for stage, promotional and documentary-style content.",
+            "Planned pre-event, on-site and post-event communication; worked with creative and production teams."
+          ],
+          "metrics": [
+            {
+              "value": "~500",
+              "label": "Show attendees"
+            }
+          ],
+          "note": "Approximate attendance from the original portfolio."
+        }
+      ]
+    },
+    {
+      "id": "lebros",
+      "name": "Le Bros",
+      "date": "2026",
+      "type": "Freelance client",
+      "role": "PR Specialist",
+      "context": "PR, event & public-interest communications",
+      "intro": "Supported business-event communications and two separate public-health initiatives, with responsibilities spanning planning, editorial execution, stakeholder communication and reporting.",
+      "scope": [
+        [
+          "PR & editorial direction",
+          "Developed communication plans, editorial themes, policy messages, PR angles and media materials."
+        ],
+        [
+          "Content & event communications",
+          "Produced social content, creative briefs, event recaps, press releases and partner appreciation materials."
+        ],
+        [
+          "Research & stakeholders",
+          "Prepared bilingual interview questions, monitored media, coordinated messages and consolidated campaign reports."
+        ]
+      ],
+      "projects": [
+        {
+          "id": "vsm",
+          "name": "VSMCamp & CSMOSummit 2026",
+          "kind": "Business & marketing forum · 19–20 Nov 2026",
+          "summary": "The Agentic Marketplace — a two-day forum in Hanoi exploring how AI agents are changing customer choice.",
+          "images": [
+            {
+              "file": "vsmcamp",
+              "alt": "VSMCamp and CSMOSummit 2026 conference stage"
+            }
+          ],
+          "contribution": [
+            "Developed communications plan and editorial themes around Agentic AI, marketing and sales.",
+            "Prepared PR angles, press releases, media kits and social content.",
+            "Developed creative briefs, recaps, partner appreciation content and the Yên Lam AI Agent audience-facing feature."
+          ],
+          "result": "Forum communications and content outputs; no verified campaign KPI supplied."
+        },
+        {
+          "id": "tobacco",
+          "name": "Tobacco Control Communications",
+          "kind": "Public health · Policy advocacy",
+          "summary": "Supported communications for CTFK’s tobacco control work in Vietnam, including policy dialogue, media engagement and digital advocacy.",
+          "images": [
+            {
+              "file": "tobacco-dialogue",
+              "alt": "Nhân Dân dialogue on youth saying no to tobacco"
+            },
+            {
+              "file": "tobacco-seminar",
+              "alt": "Press Department tobacco control seminar"
+            },
+            {
+              "file": "tobacco-vtv",
+              "alt": "VTV Digital news feature on tobacco control"
+            }
+          ],
+          "contribution": [
+            "Developed policy messages, press materials and event content for seminars and policy discussions.",
+            "Produced public-facing social and digital content explaining policy proposals and health risks.",
+            "Consolidated campaign materials and communications results for the advocacy report."
+          ],
+          "results": [
+            {
+              "title": "Không Khói social channel",
+              "metrics": [
+                {
+                  "value": "59",
+                  "label": "Posts"
+                },
+                {
+                  "value": "6.3M",
+                  "label": "Views"
+                },
+                {
+                  "value": "555K",
+                  "label": "Engagements"
+                }
+              ]
+            },
+            {
+              "title": "VTV Digital",
+              "metrics": [
+                {
+                  "value": ">1.9M",
+                  "label": "Views"
+                },
+                {
+                  "value": ">14K",
+                  "label": "Reactions"
+                },
+                {
+                  "value": ">2.5K",
+                  "label": "Shares"
+                }
+              ]
+            },
+            {
+              "title": "Nhân Dân policy dialogue",
+              "metrics": [
+                {
+                  "value": "1.9K",
+                  "label": "Media articles"
+                },
+                {
+                  "value": "95%",
+                  "label": "Online media articles"
+                }
+              ]
+            },
+            {
+              "title": "Press Department seminar",
+              "metrics": [
+                {
+                  "value": "136",
+                  "label": "Media articles"
+                },
+                {
+                  "value": "100%",
+                  "label": "Positive coverage"
+                }
+              ]
+            }
+          ],
+          "result": "Policy milestone: 465 of 481 National Assembly members present voted in favour of the tobacco control law amendment. This is a broader policy milestone, not an individual attribution.",
+          "note": "Campaign-level results as reported in the 2026 communications report. Views, engagements and media articles are distinct metrics and are not aggregated."
+        },
+        {
+          "id": "drowning",
+          "name": "Drowning Prevention Communications",
+          "kind": "Public health · Social impact",
+          "summary": "Supported communications for Vietnam’s child injury and drowning prevention programme.",
+          "images": [
+            {
+              "file": "drowning-meeting",
+              "alt": "Launch and signing event for the child injury and drowning prevention plans"
+            }
+          ],
+          "contribution": [
+            "Drafted and edited press releases, event content and social communication materials.",
+            "Prepared bilingual interview questions for WHO and Bloomberg Philanthropies representatives.",
+            "Conducted media research, including English-language media monitoring, and supported stakeholder communications."
+          ],
+          "result": "8 December 2026: launch of the health sector’s child injury prevention plan and signing of the intersectoral child drowning prevention plan for 2026–2030.",
+          "note": "Programme milestone; no campaign reach or engagement figure supplied."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    [
+      "Strategic communications",
+      "Communication plans, campaign messaging and editorial direction."
+    ],
+    [
+      "PR & media relations",
+      "Press releases, media kits, PR angles and event communication."
+    ],
+    [
+      "Content & storytelling",
+      "PR articles, social posts, scripts and audience-facing materials."
+    ],
+    [
+      "Project communications",
+      "Pre-event, live and post-event communications."
+    ],
+    [
+      "Stakeholder communications",
+      "Expert interviews, bilingual content and partner messaging."
+    ],
+    [
+      "Research & reporting",
+      "Media monitoring, campaign performance reports and recommendations."
+    ]
+  ]
+}
